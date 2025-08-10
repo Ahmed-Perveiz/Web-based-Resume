@@ -1,0 +1,95 @@
+header{
+    text-align: center;
+    padding: 2px;
+}
+
+.name{
+    color: purple;
+    font-size:xx-large;
+    font-weight: bold;
+    margin-bottom: 10px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+
+.contact{
+    font-size: 15px;
+    color: black;
+    margin: 5px 0;
+}
+.pic img{
+    width: 119px; 
+    position: absolute;
+    top: 6px;
+    left: 16px;
+    border-radius: 4%;
+}
+.link1{
+    font-size: 15px;
+    text-decoration: underline;
+    font-weight: bold;
+
+}
+.intro h2 {
+  color: purple;
+  font-weight: bold;
+  font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+  margin-bottom: 10px;
+}
+
+.intro2{
+    font-size: 15px;
+    margin: 16px 30px;
+    line-height: 1.6;
+
+}
+
+.projects h2 {
+   color: purple;
+   font-weight: bold;
+   font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+   margin-bottom: 15px;
+   margin-top: 20px;
+   
+}
+
+.projects2{
+    font-size: 14px;
+    margin: 10px 30px;
+    line-height: 1.6;
+
+}
+
+.education h2{
+    font-weight: bold;
+    color: purple;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    margin-bottom: 15px;
+    margin-top: 20px;
+
+}
+
+.foot{
+    text-align: center;
+}
+
+.edu{
+    font-size: 14px;
+    margin: 10px 30px;
+    line-height: 1.6;
+
+}
+
+.skill h2{
+    font-weight: bold;
+    color: purple;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    margin-bottom: 15px;
+    margin-top: 10px;
+
+}
+.skill1 ul li {
+    font-size: 14px;
+    margin: 5px 2px;
+    line-height: 1.6;
+
+}
